@@ -1,0 +1,25 @@
+Lambda.in for 3(a)
+Z 0 GE 150
+X 30 N
+Y 32 N
+L 0 N
+Z 0 N
+a1 0 N
+a2 0 N
+c 0 N
+Yp 0 N
+b 1 N
+
+
+Lambda.in for 3(b)
+X 8 N
+Y 1 N
+b 20 N
+a1 0 N
+c 0 N
+Xp 0 N
+L 0 N
+a2 0 N
+Yp 0 N
+W1 0 N
+W2 0 N
